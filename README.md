@@ -1,1 +1,0 @@
-# StockVision-DAV-AAT
